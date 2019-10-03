@@ -19,3 +19,6 @@ In the terminal, run the command `curl -X GET localhost:8080/carts/{cart_id}/rem
 
 ## List the contents of a cart
 In the terminal, run the command `curl -X GET localhost:8080/carts/{cart_id}`
+
+## View the contents of the database
+The contents of the database can be viewed by navigating to `localhost:8080/h2-console` with the JDBC URL as `jdbc:h2:mem:bell-challenge`, username `sa` and blank password
